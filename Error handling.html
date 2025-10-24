@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>JavaScrpit Error Handling</h2>
+    <p id="error_handling"></p>
+    <script>
+        try{
+            addalert("Welcome guest!");
+        }
+        catch(err){
+            document.getElementById("error_message").innerHTML=err.message;
+        }
+    </script>
+</body>
+</html>
